@@ -1,0 +1,4 @@
+pandas==2.2.3
+altair==5.5.0
+nbformat>=5.10,<6
+ipykernel>=6,<8

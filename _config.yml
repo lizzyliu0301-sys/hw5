@@ -1,0 +1,43 @@
+title: "Shiqi Liu | IS445"
+description: "Data visualization coursework by Shiqi Liu."
+url: "https://lizzyliu0301-sys.github.io"
+baseurl: ""
+repository: "lizzyliu0301-sys/lizzyliu0301-sys.github.io"
+open_new_tab: false
+plugins:
+  - jekyll-sitemap
+markdown: kramdown
+kramdown:
+  input: GFM
+author:
+  name: "Shiqi Liu"
+  image: "/assets/pngs/hw5-bfro-preview.png"
+  github: "lizzyliu0301-sys"
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "page"
+analytics:
+  enabled: false
+buymeacoffee:
+  enabled: false
+nav_exclude:
+  - pages/404.html
+exclude:
+  - README.md
+  - README_中文.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE.md
+  - python_notebooks
+  - requirements.txt
+  - VALIDATION.md
+  - index.html
+  - Index.html
+  - vendor
